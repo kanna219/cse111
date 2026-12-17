@@ -1,0 +1,49 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program?
+    Secure Login System with Account Lockout
+
+2. What real-world problem will your program address or help to solve?
+    It can help users check weak passwords and protect their personal data.
+    Also, it can stop someone from trying to log in infinitely many times by counting failed attempts.
+
+3. What will you learn from developing this program?
+    I will learn how to write Python code that works with a MySQL database to save user accounts and security logs. I will also learn how to encrypt passwords to keep them secure.
+
+4. What Python modules will your program use?
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+    datetime, functools, hashlib, mysql.connector, pytest
+
+5. Will you separate your Python program into functions that each
+perform a single task?
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+    Yes. I will divide my program into small functions that take parameters and return results.
+    - hash_password(password): Takes a string and returns a secure hashed string.
+    - check_lockout(failed_count): Takes the number of failures and returns True if it is 3 or more.
+    - check_password_policy(password): Checks password length and returns True or False.
+
+6. Will you write test functions to test at least two of your program
+functions?
+    Yes, I will use pytest to test at least three functions above.

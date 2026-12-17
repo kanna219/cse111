@@ -1,0 +1,26 @@
+Please respond thoroughly (at least two sentences for each question) to
+the following three questions.
+
+1. Describe an experience you had this semester where you saw the power of
+functions.
+
+Functions helped me a lot this semester because they made my code clean and easy to read. 
+By breaking my program into smaller parts, I could easily organize what I wanted to do. 
+This structure also helped me quickly find where bugs were happening when my program had an error.
+
+
+
+2. In your judgment, what is the value of test functions?
+
+The value of test functions is that they help us find errors quickly and step by step. 
+Instead of running the whole program again and again to guess where the bug is, 
+test functions show us which specific part is not working.
+
+
+3. Describe your process for troubleshooting and fixing a program that
+has a problem. What is one thing you can do to improve your process?
+
+When my program has a problem, I usually read the error message first and check my code line by line to see what is wrong.
+To improve my process, I want to use test functions and try-except blocks more often from the start. 
+Doing this will help me catch errors earlier and prevent the program from crashing.
+
